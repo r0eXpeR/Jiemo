@@ -293,7 +293,7 @@ Windows 版更新时先从托盘退出，再解压新版本覆盖程序文件。
 
 由社区维护（[**@narmi924**](https://github.com/narmi924)）。
 
-从 [v1.1.0 发布附件](https://github.com/r0eXpeR/Jiemo/releases/tag/v1.1.0)下载 `Jiemo-Windows.zip`。这个正式包提供区域截图和标注。要试用 Windows 长截图，登录 GitHub，在 [Windows 构建记录](https://github.com/r0eXpeR/Jiemo/actions/workflows/windows.yml)中打开包含长截图改动的成功运行，从 **Artifacts** 下载同名 ZIP。
+从 [Releases](https://github.com/r0eXpeR/Jiemo/releases/latest) 下载 `Jiemo-Windows.zip`。1.1.1 起包含滚动长截图。
 
 在 Windows 10 1903 及以上版本或 Windows 11 上，解压 ZIP，保留同目录下的 `Jiemo.exe.config`，双击 `Jiemo.exe`。程序使用系统随附的 .NET Framework 4.8 或更高版本。托盘中双击截墨即可截图，右键进入设置。再次启动程序也会打开设置。
 

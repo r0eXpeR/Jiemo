@@ -11,7 +11,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <ApplicationIcon>Jiemo.ico</ApplicationIcon>
     <Product>截墨 Jiemo</Product>
-    <Version>1.1.0</Version>
+    <Version>1.1.1</Version>
     <Description>在冻结的屏幕上框选、标注和复制截图</Description>
   </PropertyGroup>
   <ItemGroup>
